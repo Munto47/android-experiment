@@ -1,0 +1,35 @@
+{
+  "skill_name": "android-experiment",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我需要在 D:\\lab\\android-exp03 下创建一个 Android 实验项目，包名是 com.example.lab03，实验名称叫'实验三：组件与通讯'。需要实现三个功能模块：(1) Activity 生命周期演示，(2) 常用 UI 组件演示（TextView、EditText、Button、CheckBox、RadioButton、SeekBar 等），(3) Intent 通信演示（显式 Intent、带数据传递、startActivityForResult、隐式 Intent）。然后帮我构建项目，在模拟器上运行，截取各功能的截图，最后生成实验报告 docx。",
+      "expected_output": "完整的 Android 项目 + 构建成功的 APK + 多张功能截图 + 格式化的 docx 实验报告",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "帮我检查一下这台机器能不能开发 Android 项目？我需要知道有没有装 Java、Android SDK、Gradle 和模拟器。",
+      "expected_output": "环境检测报告，列出 Java/SDK/Gradle/AVD 的存在情况",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我的 Android 实验项目构建失败了，报错 'resource mipmap/ic_launcher not found'，还有 'compileSdk 36 not tested with AGP 8.2.0' 的警告。项目在 D:\\android\\myexp 下，本地 SDK 在 D:\\Android\\Sdk。帮我修复。",
+      "expected_output": "修复后的项目可以成功构建（图标引用改为系统默认，compileSdk 警告被抑制），APK 生成成功",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "基于我现有的 Android 项目 D:\\android\\lab03（已经构建成功，APK 在 app/build/outputs/apk/debug/），帮我在已启动的模拟器上自动截取以下截图：主界面、生命周期日志界面、UI 组件界面、Intent 通信界面。截完图后生成一份 docx 实验报告。",
+      "expected_output": "多张模拟器截图 + 完整的实验报告 docx",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "我需要写一个 Android Activity 生命周期的演示程序。要求在每个生命周期回调（onCreate/onStart/onResume/onPause/onStop/onRestart/onDestroy）里打印 Log.d 日志，并且界面上有一个 TextView 实时显示所有日志。还要有一个按钮能启动第二个 Activity 来触发 onPause/onStop。",
+      "expected_output": "完整的 LifecycleActivity.kt + activity_lifecycle.xml 布局文件",
+      "files": []
+    }
+  ]
+}

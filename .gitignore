@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs (for projects created by the skill)
+build/
+app/build/
+*.apk
+*.aab
+
+# Python virtual env
+venv/
+.venv/
